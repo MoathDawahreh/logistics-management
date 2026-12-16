@@ -54,7 +54,7 @@
     "uuid": "^14.0.3"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^8.1.7",
     "@nestjs/cli": "^12.0.12",
     "@nestjs/config": "^12.1.1",
     "@nestjs/schematics": "^12.0.17",
